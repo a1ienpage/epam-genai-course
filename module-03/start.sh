@@ -41,16 +41,20 @@ if [ ! -f storage/index.json ]; then
 fi
 
 if curl -fsS --max-time 2 http://127.0.0.1:8501/_stcore/health >/dev/null 2>&1; then
-  open http://127.0.0.1:8501
+  if [ "${EVENTDESK_NO_BROWSER:-0}" != 1 ]; then
+    open http://127.0.0.1:8501
+  fi
   exit 0
 fi
-(
-  for attempt in {1..30}; do
-    if curl -fsS --max-time 2 http://127.0.0.1:8501/_stcore/health >/dev/null 2>&1; then
-      open http://127.0.0.1:8501
-      break
-    fi
-    sleep 1
-  done
-) &
+if [ "${EVENTDESK_NO_BROWSER:-0}" != 1 ]; then
+  (
+    for attempt in {1..30}; do
+      if curl -fsS --max-time 2 http://127.0.0.1:8501/_stcore/health >/dev/null 2>&1; then
+        open http://127.0.0.1:8501
+        break
+      fi
+      sleep 1
+    done
+  ) &
+fi
 exec uv run streamlit run app.py
