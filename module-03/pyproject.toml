@@ -1,0 +1,32 @@
+[project]
+name = "eventdesk"
+version = "0.1.0"
+description = "A local RAG assistant for a fictional student hackathon"
+requires-python = ">=3.11"
+dependencies = [
+  "fastembed>=0.7,<1",
+  "qdrant-client>=1.16,<2",
+  "streamlit>=1.50,<2",
+  "httpx>=0.28,<1",
+  "python-dotenv>=1.1,<2",
+  "pyyaml>=6,<7",
+  "rank-bm25>=0.2,<1",
+  "snowballstemmer>=3,<4",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.12,<1"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

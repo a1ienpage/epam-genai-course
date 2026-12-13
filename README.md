@@ -11,3 +11,8 @@ Author: Aliaskar Avgust
 - [Resource access check](module-01/resource-access.md): confirmed access and outstanding VPN-related checks.
 - [Vocabulary relationship graphs](module-01/vocabulary-graph.html): separate explicit and implicit usage frequencies, a complete frequency table, and supporting evidence. Download the file and open it in a browser; GitHub's file view shows its source.
 - [Graph data](module-01/graph-data.json) and [reproduction script](module-01/build_graph.py): run `python3 module-01/build_graph.py` from the repository root; no extra packages are required.
+
+## Module 03 - Retrieval-Augmented Generation
+
+- [EventDesk](module-03/README.md): a local RAG assistant for fictional student hackathon documents, with real embeddings, persistent Qdrant vector search, an LLM client and a Streamlit interface.
+- [Dataset](module-03/data/README.md), [evaluation](module-03/evaluation/README.md) and [demo guide](module-03/DEMO.md).

@@ -1,0 +1,58 @@
+{
+  "recorded_at": "2026-12-13T20:39:54.662030+00:00",
+  "python": "3.13.9",
+  "system": "Darwin",
+  "architecture": "arm64",
+  "packages": {
+    "fastembed": "0.9.1",
+    "qdrant-client": "1.20.1",
+    "streamlit": "1.68.0",
+    "onnxruntime": "1.32.0",
+    "httpx": "0.29.0",
+    "rank-bm25": "0.2.2",
+    "snowballstemmer": "3.2.1"
+  },
+  "embedding": {
+    "name": "BAAI/bge-small-en-v1.5",
+    "artifact_repository": "Qdrant/bge-small-en-v1.5-onnx-Q",
+    "snapshot_revision": "aa8f8b060edb00e03bfdd08813a2949946c8ba55",
+    "onnx_sha256": "51f1bd0addd6e859e42c2c8021a5e5461385bb676a649f4b269aa445449f2431",
+    "dimensions": 384
+  },
+  "ollama_version": {
+    "version": "0.40.22"
+  },
+  "llm": {
+    "name": "qwen3:4b",
+    "model": "qwen3:4b",
+    "modified_at": "2026-12-14T01:39:18.058821202+05:00",
+    "size": 2497293931,
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ]
+  },
+  "generation": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 650,
+    "think": false
+  },
+  "note": "Model tags can change. These digests identify the actual artifacts used for this run. uv.lock pins Python dependencies."
+}

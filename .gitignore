@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env
+module-03/.cache/
+module-03/storage/
+module-03/.tools/
+module-03/*.log
+module-03/evaluation/latest.json
+module-03/evaluation/retrieval-latest.json
