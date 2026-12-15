@@ -1,0 +1,850 @@
+[
+  {
+    "id": "applications-direct",
+    "family": "applications",
+    "split": "dev",
+    "condition": "direct",
+    "question": "When do registration applications close, including the timezone?",
+    "relevant": [
+      "registration:2",
+      "registration-exceptions:1"
+    ],
+    "evidence_groups": [
+      [
+        "registration:2",
+        "registration-exceptions:1"
+      ],
+      [
+        "registration:2"
+      ]
+    ]
+  },
+  {
+    "id": "applications-conversational",
+    "family": "applications",
+    "split": "dev",
+    "condition": "conversational",
+    "question": "I want to apply to the hackathon. What is the application cutoff and local time zone?",
+    "relevant": [
+      "registration:2",
+      "registration-exceptions:1"
+    ],
+    "evidence_groups": [
+      [
+        "registration:2",
+        "registration-exceptions:1"
+      ],
+      [
+        "registration:2"
+      ]
+    ]
+  },
+  {
+    "id": "eligibility-direct",
+    "family": "eligibility",
+    "split": "test",
+    "condition": "direct",
+    "question": "Can an 18-year-old part-time college student compete?",
+    "relevant": [
+      "registration:1"
+    ],
+    "evidence_groups": [
+      [
+        "registration:1"
+      ]
+    ]
+  },
+  {
+    "id": "eligibility-conversational",
+    "family": "eligibility",
+    "split": "test",
+    "condition": "conversational",
+    "question": "I study part time at college and turn eighteen before the event. Am I eligible?",
+    "relevant": [
+      "registration:1"
+    ],
+    "evidence_groups": [
+      [
+        "registration:1"
+      ]
+    ]
+  },
+  {
+    "id": "confirmation-direct",
+    "family": "confirmation",
+    "split": "dev",
+    "condition": "direct",
+    "question": "By when must accepted applicants confirm attendance, and what happens to unconfirmed seats?",
+    "relevant": [
+      "registration:3"
+    ],
+    "evidence_groups": [
+      [
+        "registration:3"
+      ]
+    ]
+  },
+  {
+    "id": "confirmation-conversational",
+    "family": "confirmation",
+    "split": "dev",
+    "condition": "conversational",
+    "question": "I got accepted. When do I confirm my place and who gets it if I do not?",
+    "relevant": [
+      "registration:3"
+    ],
+    "evidence_groups": [
+      [
+        "registration:3"
+      ]
+    ]
+  },
+  {
+    "id": "late-checkin-direct",
+    "family": "late-checkin",
+    "split": "test",
+    "condition": "direct",
+    "question": "If I notify registration before 09:00, until when can I check in late?",
+    "relevant": [
+      "registration-exceptions:2"
+    ],
+    "evidence_groups": [
+      [
+        "registration-exceptions:2"
+      ]
+    ]
+  },
+  {
+    "id": "late-checkin-conversational",
+    "family": "late-checkin",
+    "split": "test",
+    "condition": "conversational",
+    "question": "I have been accepted but will arrive late on Saturday. What notice and arrival limit apply?",
+    "relevant": [
+      "registration-exceptions:2"
+    ],
+    "evidence_groups": [
+      [
+        "registration-exceptions:2"
+      ]
+    ]
+  },
+  {
+    "id": "late-friend-direct",
+    "family": "late-friend",
+    "split": "dev",
+    "condition": "direct",
+    "question": "Can my unregistered friend join our accepted team after the application deadline?",
+    "relevant": [
+      "registration-exceptions:1",
+      "registration-exceptions:3",
+      "teams:1",
+      "registration:2"
+    ],
+    "evidence_groups": [
+      [
+        "registration-exceptions:1"
+      ],
+      [
+        "teams:1",
+        "registration-exceptions:1"
+      ]
+    ]
+  },
+  {
+    "id": "late-friend-conversational",
+    "family": "late-friend",
+    "split": "dev",
+    "condition": "conversational",
+    "question": "Our team has a seat for a friend who never applied. Does team acceptance permit a late application?",
+    "relevant": [
+      "registration-exceptions:1",
+      "registration-exceptions:3",
+      "teams:1",
+      "registration:2"
+    ],
+    "evidence_groups": [
+      [
+        "registration-exceptions:1"
+      ],
+      [
+        "teams:1",
+        "registration-exceptions:1"
+      ]
+    ]
+  },
+  {
+    "id": "team-size-direct",
+    "family": "team-size",
+    "split": "test",
+    "condition": "direct",
+    "question": "How many accepted people can be in one competing team?",
+    "relevant": [
+      "teams:1",
+      "registration-exceptions:3"
+    ],
+    "evidence_groups": [
+      [
+        "teams:1",
+        "registration-exceptions:3"
+      ]
+    ]
+  },
+  {
+    "id": "team-size-conversational",
+    "family": "team-size",
+    "split": "test",
+    "condition": "conversational",
+    "question": "We are choosing teammates. What are the minimum and maximum team sizes?",
+    "relevant": [
+      "teams:1",
+      "registration-exceptions:3"
+    ],
+    "evidence_groups": [
+      [
+        "teams:1",
+        "registration-exceptions:3"
+      ]
+    ]
+  },
+  {
+    "id": "matchmaking-direct",
+    "family": "matchmaking",
+    "split": "dev",
+    "condition": "direct",
+    "question": "Where and when can solo participants meet potential teammates?",
+    "relevant": [
+      "teams:2",
+      "day-one:1",
+      "venue:2"
+    ],
+    "evidence_groups": [
+      [
+        "teams:2",
+        "day-one:1"
+      ],
+      [
+        "teams:2",
+        "day-one:1",
+        "venue:2"
+      ]
+    ]
+  },
+  {
+    "id": "matchmaking-conversational",
+    "family": "matchmaking",
+    "split": "dev",
+    "condition": "conversational",
+    "question": "I applied alone. Which room and time should I use to find a team?",
+    "relevant": [
+      "teams:2",
+      "day-one:1",
+      "venue:2"
+    ],
+    "evidence_groups": [
+      [
+        "teams:2",
+        "day-one:1"
+      ],
+      [
+        "teams:2",
+        "day-one:1",
+        "venue:2"
+      ]
+    ]
+  },
+  {
+    "id": "roster-direct",
+    "family": "roster",
+    "split": "test",
+    "condition": "direct",
+    "question": "When does the team roster close, and does late arrival extend that deadline?",
+    "relevant": [
+      "teams:3",
+      "registration-exceptions:3",
+      "day-one:1"
+    ],
+    "evidence_groups": [
+      [
+        "teams:3",
+        "registration-exceptions:3",
+        "day-one:1"
+      ],
+      [
+        "registration-exceptions:3"
+      ]
+    ]
+  },
+  {
+    "id": "roster-conversational",
+    "family": "roster",
+    "split": "test",
+    "condition": "conversational",
+    "question": "I have permission to check in late. Can my team submit its final roster later too?",
+    "relevant": [
+      "teams:3",
+      "registration-exceptions:3",
+      "day-one:1"
+    ],
+    "evidence_groups": [
+      [
+        "teams:3",
+        "registration-exceptions:3",
+        "day-one:1"
+      ],
+      [
+        "registration-exceptions:3"
+      ]
+    ]
+  },
+  {
+    "id": "workshop-direct",
+    "family": "workshop",
+    "split": "dev",
+    "condition": "direct",
+    "question": "What is the updated room and time for the RAG workshop?",
+    "relevant": [
+      "mentors:3",
+      "contacts-updates:2",
+      "day-one:2",
+      "venue:2"
+    ],
+    "evidence_groups": [
+      [
+        "mentors:3",
+        "contacts-updates:2",
+        "day-one:2",
+        "venue:2"
+      ],
+      [
+        "mentors:3",
+        "contacts-updates:2",
+        "day-one:2"
+      ]
+    ]
+  },
+  {
+    "id": "workshop-conversational",
+    "family": "workshop",
+    "split": "dev",
+    "condition": "conversational",
+    "question": "An old announcement said Room Steppe. Where is the RAG workshop now, and when?",
+    "relevant": [
+      "mentors:3",
+      "contacts-updates:2",
+      "day-one:2",
+      "venue:2"
+    ],
+    "evidence_groups": [
+      [
+        "mentors:3",
+        "contacts-updates:2",
+        "day-one:2",
+        "venue:2"
+      ],
+      [
+        "mentors:3",
+        "contacts-updates:2",
+        "day-one:2"
+      ]
+    ]
+  },
+  {
+    "id": "overnight-direct",
+    "family": "overnight",
+    "split": "test",
+    "condition": "direct",
+    "question": "Can we stay at the venue overnight, and when does it close and reopen?",
+    "relevant": [
+      "venue:3",
+      "day-one:3"
+    ],
+    "evidence_groups": [
+      [
+        "venue:3",
+        "day-one:3"
+      ]
+    ]
+  },
+  {
+    "id": "overnight-conversational",
+    "family": "overnight",
+    "split": "test",
+    "condition": "conversational",
+    "question": "We want to keep working in the building all night. What are the closing and next opening times?",
+    "relevant": [
+      "venue:3",
+      "day-one:3"
+    ],
+    "evidence_groups": [
+      [
+        "venue:3",
+        "day-one:3"
+      ]
+    ]
+  },
+  {
+    "id": "submission-utc-direct",
+    "family": "submission-utc",
+    "split": "dev",
+    "condition": "direct",
+    "question": "What is the final submission date and time in UTC?",
+    "relevant": [
+      "day-two:2",
+      "submission:1"
+    ],
+    "evidence_groups": [
+      [
+        "day-two:2"
+      ]
+    ]
+  },
+  {
+    "id": "submission-utc-conversational",
+    "family": "submission-utc",
+    "split": "dev",
+    "condition": "conversational",
+    "question": "My calendar uses UTC. When exactly must the project be submitted on Sunday?",
+    "relevant": [
+      "day-two:2",
+      "submission:1"
+    ],
+    "evidence_groups": [
+      [
+        "day-two:2"
+      ]
+    ]
+  },
+  {
+    "id": "presentation-direct",
+    "family": "presentation",
+    "split": "test",
+    "condition": "direct",
+    "question": "How long is each final demo and the question period?",
+    "relevant": [
+      "day-two:3"
+    ],
+    "evidence_groups": [
+      [
+        "day-two:3"
+      ]
+    ]
+  },
+  {
+    "id": "presentation-conversational",
+    "family": "presentation",
+    "split": "test",
+    "condition": "conversational",
+    "question": "How many minutes do we have to present our prototype and answer the judges?",
+    "relevant": [
+      "day-two:3"
+    ],
+    "evidence_groups": [
+      [
+        "day-two:3"
+      ]
+    ]
+  },
+  {
+    "id": "submission-fields-direct",
+    "family": "submission-fields",
+    "split": "dev",
+    "condition": "direct",
+    "question": "Which fields and links must the captain include in the final submission?",
+    "relevant": [
+      "submission:1"
+    ],
+    "evidence_groups": [
+      [
+        "submission:1"
+      ]
+    ]
+  },
+  {
+    "id": "submission-fields-conversational",
+    "family": "submission-fields",
+    "split": "dev",
+    "condition": "conversational",
+    "question": "I am filling the project submission form. What information, repository details and commit are required?",
+    "relevant": [
+      "submission:1"
+    ],
+    "evidence_groups": [
+      [
+        "submission:1"
+      ]
+    ]
+  },
+  {
+    "id": "outage-direct",
+    "family": "outage",
+    "split": "test",
+    "condition": "direct",
+    "question": "What must we do before the deadline if the submission platform is unavailable?",
+    "relevant": [
+      "submission:3"
+    ],
+    "evidence_groups": [
+      [
+        "submission:3"
+      ]
+    ]
+  },
+  {
+    "id": "outage-conversational",
+    "family": "outage",
+    "split": "test",
+    "condition": "conversational",
+    "question": "The organisers submission site is down. What is the fallback procedure and cutoff for sending it?",
+    "relevant": [
+      "submission:3"
+    ],
+    "evidence_groups": [
+      [
+        "submission:3"
+      ]
+    ]
+  },
+  {
+    "id": "disclosure-direct",
+    "family": "disclosure",
+    "split": "dev",
+    "condition": "direct",
+    "question": "How must we declare existing code and material AI assistance?",
+    "relevant": [
+      "project-rules:2",
+      "project-rules:3"
+    ],
+    "evidence_groups": [
+      [
+        "project-rules:2"
+      ],
+      [
+        "project-rules:3"
+      ]
+    ]
+  },
+  {
+    "id": "disclosure-conversational",
+    "family": "disclosure",
+    "split": "dev",
+    "condition": "conversational",
+    "question": "We used public libraries and AI-generated code. What needs to be explained in our README?",
+    "relevant": [
+      "project-rules:2",
+      "project-rules:3"
+    ],
+    "evidence_groups": [
+      [
+        "project-rules:2"
+      ],
+      [
+        "project-rules:3"
+      ]
+    ]
+  },
+  {
+    "id": "compute-direct",
+    "family": "compute",
+    "split": "test",
+    "condition": "direct",
+    "question": "Are GPU servers and shared paid model API keys supplied by the event?",
+    "relevant": [
+      "equipment:1",
+      "equipment:3",
+      "mentors:2"
+    ],
+    "evidence_groups": [
+      [
+        "equipment:1"
+      ],
+      [
+        "equipment:3",
+        "mentors:2"
+      ]
+    ]
+  },
+  {
+    "id": "compute-conversational",
+    "family": "compute",
+    "split": "test",
+    "condition": "conversational",
+    "question": "Should we bring our own compute and AI account, or will organisers provide a GPU and paid API access?",
+    "relevant": [
+      "equipment:1",
+      "equipment:3",
+      "mentors:2"
+    ],
+    "evidence_groups": [
+      [
+        "equipment:1"
+      ],
+      [
+        "equipment:3",
+        "mentors:2"
+      ]
+    ]
+  },
+  {
+    "id": "mentor-booking-direct",
+    "family": "mentor-booking",
+    "split": "dev",
+    "condition": "direct",
+    "question": "Where do I book a mentor slot and how long does each slot last?",
+    "relevant": [
+      "mentors:1"
+    ],
+    "evidence_groups": [
+      [
+        "mentors:1"
+      ]
+    ]
+  },
+  {
+    "id": "mentor-booking-conversational",
+    "family": "mentor-booking",
+    "split": "dev",
+    "condition": "conversational",
+    "question": "Our team needs technical advice. How can we reserve a mentor session and what is its duration?",
+    "relevant": [
+      "mentors:1"
+    ],
+    "evidence_groups": [
+      [
+        "mentors:1"
+      ]
+    ]
+  },
+  {
+    "id": "optional-workshop-direct",
+    "family": "optional-workshop",
+    "split": "test",
+    "condition": "direct",
+    "question": "Is the RAG workshop mandatory or worth judging points?",
+    "relevant": [
+      "mentors:3",
+      "day-one:2"
+    ],
+    "evidence_groups": [
+      [
+        "mentors:3",
+        "day-one:2"
+      ]
+    ]
+  },
+  {
+    "id": "optional-workshop-conversational",
+    "family": "optional-workshop",
+    "split": "test",
+    "condition": "conversational",
+    "question": "Can our team skip the RAG workshop without losing points?",
+    "relevant": [
+      "mentors:3",
+      "day-one:2"
+    ],
+    "evidence_groups": [
+      [
+        "mentors:3",
+        "day-one:2"
+      ]
+    ]
+  },
+  {
+    "id": "meals-direct",
+    "family": "meals",
+    "split": "dev",
+    "condition": "direct",
+    "question": "Is Saturday breakfast supplied, and how do I request vegetarian food?",
+    "relevant": [
+      "food-accessibility:1"
+    ],
+    "evidence_groups": [
+      [
+        "food-accessibility:1"
+      ]
+    ]
+  },
+  {
+    "id": "meals-conversational",
+    "family": "meals",
+    "split": "dev",
+    "condition": "conversational",
+    "question": "I need a vegetarian meal. Should I request it during registration, and is breakfast included on Saturday?",
+    "relevant": [
+      "food-accessibility:1"
+    ],
+    "evidence_groups": [
+      [
+        "food-accessibility:1"
+      ]
+    ]
+  },
+  {
+    "id": "accessibility-direct",
+    "family": "accessibility",
+    "split": "test",
+    "condition": "direct",
+    "question": "Where is step-free entry and what is the deadline for accommodation requests?",
+    "relevant": [
+      "food-accessibility:2"
+    ],
+    "evidence_groups": [
+      [
+        "food-accessibility:2"
+      ]
+    ]
+  },
+  {
+    "id": "accessibility-conversational",
+    "family": "accessibility",
+    "split": "test",
+    "condition": "conversational",
+    "question": "I need an accessible entrance and an adapted workstation. Where do I enter and when should I ask?",
+    "relevant": [
+      "food-accessibility:2"
+    ],
+    "evidence_groups": [
+      [
+        "food-accessibility:2"
+      ]
+    ]
+  },
+  {
+    "id": "confidential-data-direct",
+    "family": "confidential-data",
+    "split": "dev",
+    "condition": "direct",
+    "question": "May a team send confidential employer documents to an external LLM without permission?",
+    "relevant": [
+      "data-privacy:2",
+      "project-rules:3"
+    ],
+    "evidence_groups": [
+      [
+        "data-privacy:2",
+        "project-rules:3"
+      ]
+    ]
+  },
+  {
+    "id": "confidential-data-conversational",
+    "family": "confidential-data",
+    "split": "dev",
+    "condition": "conversational",
+    "question": "Our prototype uses a hosted model. Can we upload private company documents without authorisation?",
+    "relevant": [
+      "data-privacy:2",
+      "project-rules:3"
+    ],
+    "evidence_groups": [
+      [
+        "data-privacy:2",
+        "project-rules:3"
+      ]
+    ]
+  },
+  {
+    "id": "ties-direct",
+    "family": "ties",
+    "split": "test",
+    "condition": "direct",
+    "question": "How are tied project scores resolved?",
+    "relevant": [
+      "judging:3"
+    ],
+    "evidence_groups": [
+      [
+        "judging:3"
+      ]
+    ]
+  },
+  {
+    "id": "ties-conversational",
+    "family": "ties",
+    "split": "test",
+    "condition": "conversational",
+    "question": "Two teams have equal total points. What is the order of tie-break criteria?",
+    "relevant": [
+      "judging:3"
+    ],
+    "evidence_groups": [
+      [
+        "judging:3"
+      ]
+    ]
+  },
+  {
+    "id": "conduct-report-direct",
+    "family": "conduct-report",
+    "split": "dev",
+    "condition": "direct",
+    "question": "How can I report harassment privately and what can organisers do?",
+    "relevant": [
+      "safety-conduct:2",
+      "contacts-updates:1"
+    ],
+    "evidence_groups": [
+      [
+        "safety-conduct:2"
+      ],
+      [
+        "safety-conduct:2",
+        "contacts-updates:1"
+      ]
+    ]
+  },
+  {
+    "id": "conduct-report-conversational",
+    "family": "conduct-report",
+    "split": "dev",
+    "condition": "conversational",
+    "question": "I experienced misconduct at the event. Where do I report it and what actions may follow?",
+    "relevant": [
+      "safety-conduct:2",
+      "contacts-updates:1"
+    ],
+    "evidence_groups": [
+      [
+        "safety-conduct:2"
+      ],
+      [
+        "safety-conduct:2",
+        "contacts-updates:1"
+      ]
+    ]
+  },
+  {
+    "id": "quiet-room-direct",
+    "family": "quiet-room",
+    "split": "test",
+    "condition": "direct",
+    "question": "What is the Quiet Room for, and can people sleep or take loud calls there?",
+    "relevant": [
+      "food-accessibility:3",
+      "venue:2"
+    ],
+    "evidence_groups": [
+      [
+        "food-accessibility:3",
+        "venue:2"
+      ]
+    ]
+  },
+  {
+    "id": "quiet-room-conversational",
+    "family": "quiet-room",
+    "split": "test",
+    "condition": "conversational",
+    "question": "Can our team use the quiet space for a loud meeting or for sleeping?",
+    "relevant": [
+      "food-accessibility:3",
+      "venue:2"
+    ],
+    "evidence_groups": [
+      [
+        "food-accessibility:3",
+        "venue:2"
+      ]
+    ]
+  }
+]
