@@ -1,0 +1,255 @@
+[
+  {
+    "question": "Are GPU servers and paid API keys provided?",
+    "answer": "No, GPU servers are not provided and paid API keys are not supplied",
+    "citations": [
+      "equipment:1",
+      "equipment:3"
+    ],
+    "status": "answered",
+    "sources": [
+      {
+        "score": 0.7085819810717162,
+        "chunk": {
+          "id": "66f81720-2696-5514-b8bc-bb283ed7fc18",
+          "reference": "equipment:3",
+          "document_id": "equipment",
+          "source": "07-equipment-network.md",
+          "title": "Equipment, Wi-Fi and compute access",
+          "section": "Models and external services",
+          "category": "technical",
+          "version": "1.0",
+          "effective_date": "2027-02-01",
+          "tags": [
+            "laptop",
+            "Wi-Fi",
+            "internet",
+            "GPU",
+            "API",
+            "hardware"
+          ],
+          "text": "Equipment, Wi-Fi and compute access\nModels and external services\nTeams may use their own authorised AI accounts or local models. No shared paid API key is supplied by the fictional event. Any provider charge belongs to the account holder, and judges do not reward higher spending. Never embed a secret in frontend code or commit a real .env file. Use an environment variable for credentials and include only placeholder settings in the repository. A model or service outage does not automatically extend the final submission deadline."
+        },
+        "keyword_score": 0.0,
+        "fusion_score": 0.0,
+        "rerank_score": 1.4928330183029175
+      },
+      {
+        "score": 0.6025856375540717,
+        "chunk": {
+          "id": "ddda4310-50ba-5069-8731-cc117e6014d5",
+          "reference": "equipment:1",
+          "document_id": "equipment",
+          "source": "07-equipment-network.md",
+          "title": "Equipment, Wi-Fi and compute access",
+          "section": "What to bring",
+          "category": "technical",
+          "version": "1.0",
+          "effective_date": "2027-02-01",
+          "tags": [
+            "laptop",
+            "Wi-Fi",
+            "internet",
+            "GPU",
+            "API",
+            "hardware"
+          ],
+          "text": "Equipment, Wi-Fi and compute access\nWhat to bring\nBring a laptop, charger, headphones and any display adapter needed for an HDMI presentation. Organisers provide shared tables, standard power sockets and limited extension leads. There are no loan laptops. Participants are responsible for software licences, backups and local development environments. If hardware is essential to a project, the team should bring it and check the venue safety rules. The event does not provide a GPU server or a guaranteed cloud compute allowance."
+        },
+        "keyword_score": 0.0,
+        "fusion_score": 0.0,
+        "rerank_score": -3.525322914123535
+      },
+      {
+        "score": 0.5543369124565315,
+        "chunk": {
+          "id": "4801fba1-4356-57b8-a336-2b4cd4103489",
+          "reference": "mentors:2",
+          "document_id": "mentors",
+          "source": "11-mentors.md",
+          "title": "Mentor support and workshop",
+          "section": "Limits of support",
+          "category": "support",
+          "version": "1.1",
+          "effective_date": "2027-03-10",
+          "tags": [
+            "mentors",
+            "help",
+            "workshop",
+            "RAG",
+            "booking"
+          ],
+          "text": "Mentor support and workshop\nLimits of support\nMentors advise teams but do not implement competition features for them, become team members or guarantee a score. Advice should be recorded by the team and checked against the project requirements. Volunteers at reception handle logistics rather than technical debugging. Requests outside published office hours may be answered if a mentor is available, but availability is not guaranteed. The help desk cannot provide a paid API account or override an external provider's usage limits."
+        },
+        "keyword_score": 0.0,
+        "fusion_score": 0.0,
+        "rerank_score": -5.422975063323975
+      }
+    ],
+    "retrieval_seconds": 0.29,
+    "total_seconds": 4.558,
+    "llm_model": "qwen3:4b",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "retrieval_mode": "hybrid"
+  },
+  {
+    "question": "Where and when is the RAG workshop?",
+    "answer": "The RAG workshop is on Saturday, March 20, from 14:00\u201314:45 in Room Lake.",
+    "citations": [
+      "mentors:3",
+      "contacts-updates:2",
+      "day-one:2",
+      "venue:2"
+    ],
+    "status": "answered",
+    "sources": [
+      {
+        "score": 0.8075486788159942,
+        "chunk": {
+          "id": "6306e288-ef5f-5720-98db-96d7937242f7",
+          "reference": "mentors:3",
+          "document_id": "mentors",
+          "source": "11-mentors.md",
+          "title": "Mentor support and workshop",
+          "section": "Optional RAG workshop",
+          "category": "support",
+          "version": "1.1",
+          "effective_date": "2027-03-10",
+          "tags": [
+            "mentors",
+            "help",
+            "workshop",
+            "RAG",
+            "booking"
+          ],
+          "text": "Mentor support and workshop\nOptional RAG workshop\nThe RAG workshop is Saturday 14:00\u201314:45 in Room Lake. The March 10 update moved it from Room Steppe to Room Lake. Its content is chunking, embeddings, retrieval and citing sources in answers. Attendance is optional and does not directly add judging points. Teams may continue working in the Main Hall instead. There is no workshop recording promised in the dataset. The current Saturday schedule and this document both reflect the room change."
+        },
+        "keyword_score": 0.0,
+        "fusion_score": 0.0,
+        "rerank_score": 7.676633358001709
+      },
+      {
+        "score": 0.7853874086902404,
+        "chunk": {
+          "id": "02a6c4a3-7f3e-59f7-beb8-760e92709b29",
+          "reference": "contacts-updates:2",
+          "document_id": "contacts-updates",
+          "source": "15-contacts-updates.md",
+          "title": "Contacts and current document updates",
+          "section": "March 10 update",
+          "category": "support",
+          "version": "1.1",
+          "effective_date": "2027-03-10",
+          "tags": [
+            "contact",
+            "support",
+            "update",
+            "version",
+            "room",
+            "email"
+          ],
+          "text": "Contacts and current document updates\nMarch 10 update\nThe RAG workshop on Saturday March 20, 14:00\u201314:45, has moved from Room Steppe to Room Lake. The current Saturday schedule and mentor guide are version 1.1 and include this change. Matchmaking remains in Room Steppe at 10:30\u201311:15. The update does not change the workshop time, roster deadline, venue closing time or Sunday submission deadline. A remembered earlier announcement should not override these current documents."
+        },
+        "keyword_score": 0.0,
+        "fusion_score": 0.0,
+        "rerank_score": 7.135010242462158
+      },
+      {
+        "score": 0.7564220228728085,
+        "chunk": {
+          "id": "e78b067d-ce80-5164-ac09-ef414bb1579f",
+          "reference": "day-one:2",
+          "document_id": "day-one",
+          "source": "04-schedule-day-one.md",
+          "title": "Saturday schedule, March 20",
+          "section": "Afternoon",
+          "category": "schedule",
+          "version": "1.1",
+          "effective_date": "2027-03-10",
+          "tags": [
+            "Saturday",
+            "schedule",
+            "workshop",
+            "opening",
+            "lunch",
+            "coding"
+          ],
+          "text": "Saturday schedule, March 20\nAfternoon\nLunch is served 13:00\u201314:00 in the dining area. The optional RAG workshop takes place 14:00\u201314:45 in Room Lake. This location replaces Room Steppe in an earlier announcement. The workshop covers chunking, embeddings and citing retrieved sources; it is not mandatory for judging. Mentor office hours are 15:00\u201317:00 in Room Lake. Teams keep their workspace in the Main Hall during these sessions. A short progress check with organisers is at 17:30, with no slide deck required."
+        },
+        "keyword_score": 0.0,
+        "fusion_score": 0.0,
+        "rerank_score": 6.6051225662231445
+      },
+      {
+        "score": 0.5545701116284273,
+        "chunk": {
+          "id": "5f78f7b4-1fe5-591b-941e-b3aa6a4421d1",
+          "reference": "venue:2",
+          "document_id": "venue",
+          "source": "06-venue.md",
+          "title": "Venue, rooms and opening hours",
+          "section": "Room guide",
+          "category": "logistics",
+          "version": "1.0",
+          "effective_date": "2027-02-01",
+          "tags": [
+            "venue",
+            "location",
+            "rooms",
+            "overnight",
+            "opening",
+            "transport"
+          ],
+          "text": "Venue, rooms and opening hours\nRoom guide\nReception is just inside the main entrance and handles check-in, badges and lost property. The Main Hall contains team tables, the opening briefing and the final presentation stage. Room Steppe hosts matchmaking. Room Lake hosts mentor office hours and the RAG workshop. The Quiet Room is for short breaks and quiet work, not team calls. The dining area is separate from the competition tables. Do not bring hot food into the equipment area."
+        },
+        "keyword_score": 0.0,
+        "fusion_score": 0.0,
+        "rerank_score": 1.2873797416687012
+      }
+    ],
+    "retrieval_seconds": 0.191,
+    "total_seconds": 4.083,
+    "llm_model": "qwen3:4b",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "retrieval_mode": "hybrid"
+  },
+  {
+    "question": "What is the exact cash prize?",
+    "answer": "I could not find that information in the event documents.",
+    "citations": [],
+    "status": "not_documented",
+    "sources": [
+      {
+        "score": 0.7004566673321326,
+        "chunk": {
+          "id": "cb228203-83c4-5d67-b450-c3c79e05199d",
+          "reference": "judging:3",
+          "document_id": "judging",
+          "source": "10-judging.md",
+          "title": "Judging rubric and prizes",
+          "section": "Ties and awards",
+          "category": "competition",
+          "version": "1.0",
+          "effective_date": "2027-02-01",
+          "tags": [
+            "judging",
+            "scores",
+            "rubric",
+            "prizes",
+            "tie",
+            "demo"
+          ],
+          "text": "Judging rubric and prizes\nTies and awards\nIf total scores are equal, the higher working implementation score wins. If that is also equal, the higher user value score wins. Judges make the final decision if a tie remains. Awards are announced at 16:00 on Sunday. The dataset does not specify prize amounts, sponsor gifts or payment dates. EventDesk must not invent a cash prize or promise financial compensation. Participation certificates are provided to checked-in participants who complete the event feedback form."
+        },
+        "keyword_score": 0.0,
+        "fusion_score": 0.0,
+        "rerank_score": -4.364094257354736
+      }
+    ],
+    "retrieval_seconds": 0.165,
+    "total_seconds": 1.649,
+    "llm_model": "qwen3:4b",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "retrieval_mode": "hybrid"
+  }
+]

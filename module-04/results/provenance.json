@@ -1,0 +1,49 @@
+{
+  "baseline_commit": "3b26c9a5938f1222065f97e5f2126a58aae78c10",
+  "source_hashes": {
+    "eventdesk/__init__.py": "d93c1d57fa4b44e2e337c56fb75cffb99e78caea2a32a7be3c167a42cdf5a4c3",
+    "eventdesk/__main__.py": "712895de8c4702527c8408f169c79a43d2308fb49199e37404f871a4946e3f55",
+    "eventdesk/config.py": "11dc2f5ce599c95cbd53fd71a3e0f9533450fa258b952b708a64f71d0c7f3125",
+    "eventdesk/documents.py": "4bf03357f7269218c993ba1c0c0ec26d76e1452d0289396daf9e9ea06e5269d9",
+    "eventdesk/embeddings.py": "2c7384325bc6c03be17c96d0197e31619042f38acac83083f979b05a4d4da65e",
+    "eventdesk/evaluation.py": "ec8aa95a97c0de56b6e43d3399851b8e1b0eb54f725300411d02772eba7221af",
+    "eventdesk/llm.py": "c4b3afffdaa6f8cb227f1a505ffc9c1712a2c102b5eb450702330983fefa2f6d",
+    "eventdesk/retrieval.py": "59f0104c25ea4685c2c4aba9afc0982bf201439fd9c57ff1dffc6f001453440c",
+    "eventdesk/service.py": "8b65a8b969c5a916f9f1d1092d264cf154250ac9b70955b20886d1a1e3658a2a",
+    "eventdesk/store.py": "df853db8cd1d09e5590da546cbf2b014cf692e5cf834eee1592795d421882a74",
+    "data/knowledge/01-registration.md": "903200ec371bc7fd9a45312f097ff7fd6f472665c969409be2ee614731fc1350",
+    "data/knowledge/02-registration-exceptions.md": "2ba019e718ef357011d02cafbf78bb2210460e7f73e45ab05e6211e2f557e6b2",
+    "data/knowledge/03-teams.md": "29fb877c90cb238db2c50a7b57b37eab33c7f47733fe3334ccadff56bad49a19",
+    "data/knowledge/04-schedule-day-one.md": "2a6d60a0fd9fcad4af7e47b473982ee940441716cf2fe71daff13e1b81c7c4e2",
+    "data/knowledge/05-schedule-day-two.md": "5ef3b0a6c2f9e96244e56cb01ec847565246a41bcf0b8f71d536516f179e7ff7",
+    "data/knowledge/06-venue.md": "9a11ad1d1e238f3bcc8328e18d23baaf3c30cc5597e5ec84e0ad402757958869",
+    "data/knowledge/07-equipment-network.md": "262a946c1d35d52a306ed91c815099ca68a31d265906d74a3c6c78f1be5133a8",
+    "data/knowledge/08-project-rules.md": "890ae3fc24897fbb655719070f86f588feefc2bb627dfa36d4f42f1304be410a",
+    "data/knowledge/09-submission.md": "1b9915078df7bd2ea6674432aa68db9887f2a812bc0e5b6e70e8ee0b98b69797",
+    "data/knowledge/10-judging.md": "25559269c49413a2d363059d1ab8c1dfe9d730418587f8c51198e913d239ca5f",
+    "data/knowledge/11-mentors.md": "1ae32655fa845ab8c983612f61ecf1c7c9b9b25262ac728ad1a270f576ad59ad",
+    "data/knowledge/12-food-accessibility.md": "b667b2ce5f6e26ce10287cb876079f59d139e28c03c7ffafbf58962f50048691",
+    "data/knowledge/13-safety-conduct.md": "5909450d1dad33df841e7bc41bc5d84c3cc40c702fb7aca22405ce5becb74b71",
+    "data/knowledge/14-data-privacy.md": "241e9f9f865fafdeb06528e3b90501b448a42fd71b490c27fc2e605d2900639d",
+    "data/knowledge/15-contacts-updates.md": "bed3d16f39965c3a01e6419a75304caaf0efa51981593d1bcf8101e5e037ad07"
+  },
+  "benchmark_sha256": "d3ed97ba1553f11651ed33f1e0238c7b4cc4f003378a6cfc1a4f3cd7fc547513",
+  "reranker_model": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "index": {
+    "collection": "eventdesk_dc2e544f3cd4434ba5c2571792c25f01",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "dimensions": 384,
+    "documents": 15,
+    "chunks": 45,
+    "dataset_hash": "e48fa490cc4f7d87eed6f8b15b0051d6d1dec3484b7c533fa03083569043bfe1",
+    "metric": "cosine similarity",
+    "built_at": "2026-12-15T18:43:17.132853+00:00"
+  },
+  "score_scale": "raw cross-encoder logits",
+  "python_repeats": 3,
+  "bootstrap_unit": "question family",
+  "onnx_sha256": {
+    ".cache/reranker/models--Xenova--ms-marco-MiniLM-L-6-v2/snapshots/a09144355adeed5f58c8ed011d209bf8ee5a1fec/onnx/model.onnx": "c623d0bcb99f4622beb413eaef00cfbe5db20df9f1dd982da4b4f26022881870"
+  }
+}

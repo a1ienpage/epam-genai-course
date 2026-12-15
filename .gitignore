@@ -11,3 +11,6 @@ module-03/.tools/
 module-03/*.log
 module-03/evaluation/latest.json
 module-03/evaluation/retrieval-latest.json
+module-04/.cache/
+module-04/storage/
+module-04/*.log

@@ -16,3 +16,7 @@ Author: Aliaskar Avgust
 
 - [EventDesk](module-03/README.md): a local RAG assistant for fictional student hackathon documents, with real embeddings, persistent Qdrant vector search, an LLM client and a Streamlit interface.
 - [Dataset](module-03/data/README.md), [evaluation](module-03/evaluation/README.md) and [demo guide](module-03/DEMO.md).
+
+## Module 4: Advanced RAG
+
+[Improved EventDesk](module-04/README.md), [research protocol](module-04/KICKOFF.md), and [measured report](module-04/REPORT.md). Local cross-encoder reranking is evaluated against the unchanged final Module 3 baseline.
